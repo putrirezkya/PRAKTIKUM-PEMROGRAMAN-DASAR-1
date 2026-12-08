@@ -1,0 +1,29 @@
+#include <stdio.h>
+
+void perkalian() {
+    int n1, n2;
+    int baris1[100], baris2[100];
+
+    scanf("%d %d", &n1, &n2);
+
+    if (n1 != n2) {
+        printf("Jumlah tidak sama");
+    } else {
+        for (int i = 0; i < n1; i++) {
+            scanf("%d", &baris1[i]);
+        }
+
+        for (int i = 0; i < n2; i++) {
+            scanf("%d", &baris2[i]);
+        }
+
+        for (int i = 0; i < n1; i++) {
+            printf("%d ", baris1[i] * baris2[i]);
+        }
+    }
+}
+
+int main() {
+    perkalian();
+    return 0;
+}
